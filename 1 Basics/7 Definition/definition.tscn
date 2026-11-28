@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://jsxqluepdc2h"]
+
+[ext_resource type="Texture2D" uid="uid://cqmj0wwwhqw4b" path="res://icon.svg" id="1_52ano"]
+
+[node name="Definition" type="Node2D"]
+
+[node name="Icon" type="Sprite2D" parent="."]
+position = Vector2(181, 100)
+texture = ExtResource("1_52ano")
+
+[node name="Camera2D" type="Camera2D" parent="Icon"]
+zoom = Vector2(5, 5)

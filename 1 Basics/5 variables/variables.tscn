@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cdvpsgk8gn771"]
+
+[ext_resource type="Texture2D" uid="uid://cqmj0wwwhqw4b" path="res://icon.svg" id="1_p4gdl"]
+[ext_resource type="Material" uid="uid://iwjhtstul05c" path="res://1 Basics/5 variables/material.tres" id="1_uaphm"]
+[ext_resource type="Script" uid="uid://bydnae7lbora7" path="res://1 Basics/5 variables/icon.gd" id="3_umlgt"]
+
+[node name="Variables" type="Node2D" unique_id=685768031]
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1138081021]
+material = ExtResource("1_uaphm")
+position = Vector2(100, 100)
+texture = ExtResource("1_p4gdl")
+script = ExtResource("3_umlgt")
+
+[node name="Camera2D" type="Camera2D" parent="Icon" unique_id=418460178]
+zoom = Vector2(5, 5)

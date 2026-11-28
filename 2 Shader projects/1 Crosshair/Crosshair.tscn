@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://nbwhafo5yyg2"]
+
+[ext_resource type="Texture2D" uid="uid://cqmj0wwwhqw4b" path="res://icon.svg" id="1_jaxo5"]
+[ext_resource type="Material" uid="uid://ghpkjsqy5lri" path="res://2 Shader projects/1 Crosshair/material.tres" id="1_l3j00"]
+
+[node name="Crosshair" type="Node2D" unique_id=888345518]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1499282754]
+material = ExtResource("1_l3j00")
+texture = ExtResource("1_jaxo5")
+
+[node name="Camera2D" type="Camera2D" parent="Sprite2D" unique_id=758700023]
+zoom = Vector2(5, 5)

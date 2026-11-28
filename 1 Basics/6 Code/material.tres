@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b57hhgyk6qh5s"]
+
+[ext_resource type="Shader" uid="uid://bixhw5opkmu4w" path="res://1 Basics/6 Code/shader.gdshader" id="1_fxc4t"]
+
+[resource]
+shader = ExtResource("1_fxc4t")
+shader_parameter/size = 1.150000054625

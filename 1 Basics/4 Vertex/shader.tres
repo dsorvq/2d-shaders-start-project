@@ -1,0 +1,35 @@
+[gd_resource type="VisualShader" format=3 uid="uid://c3a67dqkjm8mo"]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_ck7bj"]
+input_name = "time"
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_ynudo"]
+function = 1
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_fjpm8"]
+input_name = "vertex"
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_rk68w"]
+default_input_values = [0, Vector2(0, 0), 1, Vector2(0, 0)]
+op_type = 0
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorCompose" id="VisualShaderNodeVectorCompose_6vafl"]
+default_input_values = [0, 1.0, 1, 0.0, 2, 0.0]
+expanded_output_ports = [0]
+op_type = 0
+
+[resource]
+mode = 1
+flags/light_only = false
+nodes/vertex/2/node = SubResource("VisualShaderNodeInput_ck7bj")
+nodes/vertex/2/position = Vector2(-893.3333, 146.66667)
+nodes/vertex/3/node = SubResource("VisualShaderNodeFloatFunc_ynudo")
+nodes/vertex/3/position = Vector2(-520, 173.33333)
+nodes/vertex/4/node = SubResource("VisualShaderNodeInput_fjpm8")
+nodes/vertex/4/position = Vector2(-293.33334, 13.333333)
+nodes/vertex/5/node = SubResource("VisualShaderNodeVectorOp_rk68w")
+nodes/vertex/5/position = Vector2(66.666664, 160)
+nodes/vertex/6/node = SubResource("VisualShaderNodeVectorCompose_6vafl")
+nodes/vertex/6/position = Vector2(-200, 173.33333)
+nodes/vertex/connections = PackedInt32Array(4, 0, 5, 0, 6, 0, 5, 1, 5, 0, 0, 0, 2, 0, 3, 0, 3, 0, 6, 1)

@@ -1,0 +1,42 @@
+[gd_resource type="VisualShader" format=3 uid="uid://bg7g5e3emc7r7"]
+
+[ext_resource type="Texture2D" uid="uid://cp0d8y1d3d8cq" path="res://1 Basics/3 textures/noise_texture_2d.tres" id="1_ova0n"]
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_jl51t"]
+texture = ExtResource("1_ova0n")
+
+[sub_resource type="VisualShaderNodeStep" id="VisualShaderNodeStep_ova0n"]
+default_input_values = [0, 0.515, 1, 0.475]
+
+[sub_resource type="Gradient" id="Gradient_jl51t"]
+offsets = PackedFloat32Array(0, 0.50292397, 0.84502923, 1)
+colors = PackedColorArray(0.7882353, 0, 0.8901961, 1, 0.8392157, 0, 0, 1, 0.10144365, 0, 0.7963801, 1, 0, 0, 0.90588236, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_aqsi2"]
+gradient = SubResource("Gradient_jl51t")
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_vihtp"]
+texture = SubResource("GradientTexture1D_aqsi2")
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_v67et"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_l2fgs"]
+input_name = "color"
+
+[resource]
+mode = 1
+flags/light_only = false
+nodes/fragment/0/position = Vector2(493.33334, 146.66667)
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_jl51t")
+nodes/fragment/2/position = Vector2(-480, 413.33334)
+nodes/fragment/3/node = SubResource("VisualShaderNodeStep_ova0n")
+nodes/fragment/3/position = Vector2(-173.33333, 520)
+nodes/fragment/4/node = SubResource("VisualShaderNodeTexture_vihtp")
+nodes/fragment/4/position = Vector2(-226.66667, 160)
+nodes/fragment/5/node = SubResource("VisualShaderNodeMix_v67et")
+nodes/fragment/5/position = Vector2(266.66666, 186.66667)
+nodes/fragment/6/node = SubResource("VisualShaderNodeInput_l2fgs")
+nodes/fragment/6/position = Vector2(-266.66666, -13.333333)
+nodes/fragment/connections = PackedInt32Array(2, 0, 3, 0, 5, 0, 0, 0, 3, 0, 5, 2, 4, 0, 5, 1, 6, 0, 5, 0)

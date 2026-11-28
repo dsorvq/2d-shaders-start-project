@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ghpkjsqy5lri"]
+
+[ext_resource type="Shader" uid="uid://fbpjdbtflcjo" path="res://2 Shader projects/1 Crosshair/material.gdshader" id="1_djnge"]
+
+[resource]
+shader = ExtResource("1_djnge")
+shader_parameter/center_size = 0.5570000264575
+shader_parameter/inner_circle_size = 0.4330000205675
+shader_parameter/outer_circle_size = 0.4870000231325
+shader_parameter/rectangle_size = 0.41200001957

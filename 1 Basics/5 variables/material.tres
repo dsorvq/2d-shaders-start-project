@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://iwjhtstul05c"]
+
+[ext_resource type="Shader" uid="uid://b6macy72h6asq" path="res://1 Basics/5 variables/shader.tres" id="1_1javt"]
+
+[resource]
+shader = ExtResource("1_1javt")
+shader_parameter/position_offset = 0.0
+shader_parameter/circle_size = 0.5

@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dpn0un3mjhbev"]
+
+[ext_resource type="Shader" uid="uid://dwlyjav1kj2dj" path="res://1 Basics/2 Fragment Color/shader.tres" id="1_df5wn"]
+
+[resource]
+shader = ExtResource("1_df5wn")

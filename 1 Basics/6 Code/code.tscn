@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cauff1jjdlv5k"]
+
+[ext_resource type="Material" uid="uid://b57hhgyk6qh5s" path="res://1 Basics/6 Code/material.tres" id="1_llfbv"]
+[ext_resource type="Texture2D" uid="uid://cqmj0wwwhqw4b" path="res://icon.svg" id="2_dntjq"]
+
+[node name="Code" type="Node2D" unique_id=597863343]
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1960245114]
+material = ExtResource("1_llfbv")
+position = Vector2(100, 100)
+texture = ExtResource("2_dntjq")
+
+[node name="Camera2D" type="Camera2D" parent="Icon" unique_id=374376941]
+zoom = Vector2(5, 5)
